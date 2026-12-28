@@ -1,0 +1,24 @@
+{
+ "name": "আমল — নামাজ, কুরআন, হাদিস, দোয়া এক অ্যাপে",
+ "short_name": "আমল",
+ "lang": "bn",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#04382b",
+ "theme_color": "#04382b",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.svg",
+   "sizes": "512x512",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ]
+}
